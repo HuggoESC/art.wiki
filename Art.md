@@ -2,7 +2,7 @@
 2. [Sprites](#sprites)
 3. [Level Art](#level-art)
 
-#Art Style
+# Art Style
 
 ## Concept Art
 
