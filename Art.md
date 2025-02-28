@@ -34,7 +34,7 @@ We weren't able to find detailed information about the concept art of the videog
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%205.jpg)
 
 ## Game manual
-
+You can see a pdf of the game manual [here](https://www.nintendo.co.jp/clv/manuals/en/pdf/CLV-P-NAAAE.pdf).
 # Sprites
 In order to get the sprites we downloaded them from [The Spriters Resource](https://www.spriters-resource.com/).
 
