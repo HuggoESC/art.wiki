@@ -16,4 +16,6 @@ In order to get the sprites we downloaded them from [The Spriters Resource](http
 You can check all of the sprites [here](https://www.spriters-resource.com/nes/supermariobros/)
 
 # Level art
+In this level, you can see two distinct sections. On the one hand, the open outdoor area, where bright blue skies and green hills dominate the scene, creating a cheerful and welcoming atmosphere. The warm brown of the ground and brick platforms contrast with these colors, reinforcing the classic adventure feel. On the other hand, as you progress through the level, the presence of pipes and hidden underground areas introduces a subtle shift, adding mystery and exploration to the stage. The combination of simple geometric structures and clear visual guidance makes this level an iconic introduction to the world of Super Mario, blending accessibility with a sense of discovery.
 
+You can check the map of the [level](https://github.com/HuggoESC/ARCADE/blob/main/resources/world/World_1_1.png).
