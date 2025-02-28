@@ -13,7 +13,11 @@ We weren't able to find detailed information about the concept art of the videog
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20concept%205.jpg)
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20concept%206.jpeg)
 ## Covers
-
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%201.jpg)
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%202.jpg)
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%203.jpg)
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%204.jpg)
+![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%205.jpg)
 ## Game manual
 
 # Sprites
