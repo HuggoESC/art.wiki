@@ -13,11 +13,19 @@ We weren't able to find detailed information about the concept art of the videog
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20concept%205.jpg)
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20concept%206.jpeg)
 ## Covers
+**In Japan:**
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%201.jpg)
+**In EEUU:**
+ - Front:
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%202.jpg)
+ - Back:
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%203.jpg)
+**In Europe:**
+ - Front:
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%204.jpg)
+ - Back:
 ![](https://github.com/HuggoESC/ARCADE/blob/main/Wiki%20Creation/art/wiki%20art%20cover%205.jpg)
+
 ## Game manual
 
 # Sprites
